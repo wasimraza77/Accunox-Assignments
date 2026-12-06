@@ -77,7 +77,4 @@ Open Library request stored ten books; sample scores averaged 80.00 and produced
 a visually checked chart; the CSV import stored two users. Outputs are generated
 locally under `assignment1/output/` and excluded from Git.
 
-### Assistance disclosure
 
-Implementation, documentation, and tests were developed with AI assistance.
-Do not present this repository as independently written work.
